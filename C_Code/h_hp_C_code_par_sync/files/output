@@ -1,0 +1,238 @@
+meshgen:
+maximum nr of vertex nodes, MAXVERS = 100001
+maximum nr of middle nodes, MAXNODS = 100000
+nr of init mesh elements,   NRELIS  = 2
+initial order of approx,    norder  = 2
+interval length,            XL      = 1.00
+BC flags,                   ibc1,ibc2 = 1 3
+number of eqns to solve     NREQNS  = 1
+        NRDOFS =     5 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   50.23878
+hp_strategy: error_est,rnorm =  1.68381e-01  1.97954e+00
+        NRDOFS =     6 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.43431
+hp_strategy: error_est,rnorm =  1.09022e-01  2.12532e+00
+        NRDOFS =     7 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.04950
+hp_strategy: error_est,rnorm =  9.73417e-02  2.31285e+00
+        NRDOFS =     8 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.96998
+hp_strategy: error_est,rnorm =  8.80323e-02  2.48384e+00
+        NRDOFS =     9 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.05508
+hp_strategy: error_est,rnorm =  8.05381e-02  2.63827e+00
+        NRDOFS =    10 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.21365
+hp_strategy: error_est,rnorm =  7.42587e-02  2.77666e+00
+        NRDOFS =    11 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.40253
+hp_strategy: error_est,rnorm =  6.88646e-02  2.89987e+00
+        NRDOFS =    12 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.60041
+hp_strategy: error_est,rnorm =  6.41859e-02  3.00902e+00
+        NRDOFS =    13 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.79408
+hp_strategy: error_est,rnorm =  6.01172e-02  3.10530e+00
+        NRDOFS =    14 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.97764
+hp_strategy: error_est,rnorm =  5.65785e-02  3.18997e+00
+        NRDOFS =    15 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   49.14657
+hp_strategy: error_est,rnorm =  5.35014e-02  3.26425e+00
+        NRDOFS =    16 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   49.30086
+hp_strategy: error_est,rnorm =  5.08261e-02  3.32929e+00
+        NRDOFS =    20 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.56914
+hp_strategy: error_est,rnorm =  3.73058e-02  3.38610e+00
+        NRDOFS =    22 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.45545
+hp_strategy: error_est,rnorm =  3.21556e-02  3.43576e+00
+        NRDOFS =    23 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.56771
+hp_strategy: error_est,rnorm =  3.04021e-02  3.47912e+00
+        NRDOFS =    25 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.46943
+hp_strategy: error_est,rnorm =  2.62896e-02  3.51692e+00
+        NRDOFS =    27 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.39289
+hp_strategy: error_est,rnorm =  2.28216e-02  3.54988e+00
+        NRDOFS =    29 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.33161
+hp_strategy: error_est,rnorm =  1.98718e-02  3.57860e+00
+        NRDOFS =    30 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.39877
+hp_strategy: error_est,rnorm =  1.88648e-02  3.60364e+00
+        NRDOFS =    32 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.33997
+hp_strategy: error_est,rnorm =  1.64650e-02  3.62543e+00
+        NRDOFS =    34 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.29029
+hp_strategy: error_est,rnorm =  1.43952e-02  3.64442e+00
+        NRDOFS =    36 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.24775
+hp_strategy: error_est,rnorm =  1.26028e-02  3.66096e+00
+        NRDOFS =    38 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.21110
+hp_strategy: error_est,rnorm =  1.10468e-02  3.67535e+00
+        NRDOFS =    40 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.17930
+hp_strategy: error_est,rnorm =  9.69437e-03  3.68789e+00
+        NRDOFS =    42 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.15172
+hp_strategy: error_est,rnorm =  8.51794e-03  3.69881e+00
+        NRDOFS =    44 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.12777
+hp_strategy: error_est,rnorm =  7.49422e-03  3.70831e+00
+        NRDOFS =    46 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.10692
+hp_strategy: error_est,rnorm =  6.60321e-03  3.71659e+00
+        NRDOFS =    48 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.08877
+hp_strategy: error_est,rnorm =  5.82762e-03  3.72379e+00
+        NRDOFS =    50 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.07297
+hp_strategy: error_est,rnorm =  5.15247e-03  3.73006e+00
+        NRDOFS =    52 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.05922
+hp_strategy: error_est,rnorm =  4.56473e-03  3.73552e+00
+        NRDOFS =    54 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.04725
+hp_strategy: error_est,rnorm =  4.05308e-03  3.74027e+00
+        NRDOFS =    56 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.03684
+hp_strategy: error_est,rnorm =  3.60767e-03  3.74441e+00
+        NRDOFS =    58 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.02777
+hp_strategy: error_est,rnorm =  3.21992e-03  3.74802e+00
+        NRDOFS =    60 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.01987
+hp_strategy: error_est,rnorm =  2.88236e-03  3.75115e+00
+        NRDOFS =    62 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.01299
+hp_strategy: error_est,rnorm =  2.58850e-03  3.75388e+00
+        NRDOFS =    64 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.00701
+hp_strategy: error_est,rnorm =  2.33268e-03  3.75626e+00
+        NRDOFS =    66 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   48.00180
+hp_strategy: error_est,rnorm =  2.10998e-03  3.75833e+00
+        NRDOFS =    68 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.99727
+hp_strategy: error_est,rnorm =  1.91611e-03  3.76013e+00
+        NRDOFS =    70 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.99331
+hp_strategy: error_est,rnorm =  1.74733e-03  3.76170e+00
+        NRDOFS =    72 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.98987
+hp_strategy: error_est,rnorm =  1.60040e-03  3.76306e+00
+        NRDOFS =    75 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.97902
+hp_strategy: error_est,rnorm =  1.38996e-03  3.76425e+00
+        NRDOFS =    78 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.96954
+hp_strategy: error_est,rnorm =  1.20391e-03  3.76528e+00
+        NRDOFS =    81 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.96178
+hp_strategy: error_est,rnorm =  1.04628e-03  3.76619e+00
+        NRDOFS =    83 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.95980
+hp_strategy: error_est,rnorm =  9.61887e-04  3.76697e+00
+        NRDOFS =    86 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.95333
+hp_strategy: error_est,rnorm =  8.39389e-04  3.76765e+00
+        NRDOFS =    90 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.94309
+hp_strategy: error_est,rnorm =  6.94631e-04  3.76825e+00
+        NRDOFS =    93 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.93850
+hp_strategy: error_est,rnorm =  6.05279e-04  3.76876e+00
+        NRDOFS =    95 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.93737
+hp_strategy: error_est,rnorm =  5.56811e-04  3.76921e+00
+        NRDOFS =    98 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.93358
+hp_strategy: error_est,rnorm =  4.85927e-04  3.76961e+00
+        NRDOFS =   101 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.93031
+hp_strategy: error_est,rnorm =  4.24505e-04  3.76995e+00
+        NRDOFS =   104 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.92747
+hp_strategy: error_est,rnorm =  3.71162e-04  3.77024e+00
+        NRDOFS =   107 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.92500
+hp_strategy: error_est,rnorm =  3.24780e-04  3.77050e+00
+        NRDOFS =   110 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.92286
+hp_strategy: error_est,rnorm =  2.84426e-04  3.77073e+00
+        NRDOFS =   113 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.92099
+hp_strategy: error_est,rnorm =  2.49304e-04  3.77092e+00
+        NRDOFS =   116 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91936
+hp_strategy: error_est,rnorm =  2.18725e-04  3.77109e+00
+        NRDOFS =   119 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91794
+hp_strategy: error_est,rnorm =  1.92112e-04  3.77124e+00
+        NRDOFS =   122 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91669
+hp_strategy: error_est,rnorm =  1.68930e-04  3.77137e+00
+        NRDOFS =   125 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91561
+hp_strategy: error_est,rnorm =  1.48756e-04  3.77148e+00
+        NRDOFS =   128 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91463
+hp_strategy: error_est,rnorm =  1.31132e-04  3.77158e+00
+        NRDOFS =   131 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91379
+hp_strategy: error_est,rnorm =  1.17066e-04  3.77167e+00
+        NRDOFS =   134 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91309
+hp_strategy: error_est,rnorm =  1.02740e-04  3.77175e+00
+        NRDOFS =   137 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91245
+hp_strategy: error_est,rnorm =  9.11123e-05  3.77181e+00
+        NRDOFS =   140 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91189
+hp_strategy: error_est,rnorm =  8.09910e-05  3.77187e+00
+        NRDOFS =   143 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91140
+hp_strategy: error_est,rnorm =  7.21801e-05  3.77191e+00
+        NRDOFS =   146 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91098
+hp_strategy: error_est,rnorm =  6.45156e-05  3.77196e+00
+        NRDOFS =   150 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91037
+hp_strategy: error_est,rnorm =  5.52824e-05  3.77199e+00
+        NRDOFS =   153 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.91006
+hp_strategy: error_est,rnorm =  4.94776e-05  3.77203e+00
+        NRDOFS =   156 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90979
+hp_strategy: error_est,rnorm =  4.44130e-05  3.77205e+00
+        NRDOFS =   160 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90939
+hp_strategy: error_est,rnorm =  3.83430e-05  3.77208e+00
+        NRDOFS =   163 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90921
+hp_strategy: error_est,rnorm =  3.45408e-05  3.77210e+00
+        NRDOFS =   167 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90890
+hp_strategy: error_est,rnorm =  2.98659e-05  3.77212e+00
+        NRDOFS =   171 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90863
+hp_strategy: error_est,rnorm =  2.59031e-05  3.77213e+00
+        NRDOFS =   174 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90852
+hp_strategy: error_est,rnorm =  2.33946e-05  3.77215e+00
+        NRDOFS =   178 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90831
+hp_strategy: error_est,rnorm =  2.03358e-05  3.77216e+00
+        NRDOFS =   182 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90813
+hp_strategy: error_est,rnorm =  1.77070e-05  3.77217e+00
+        NRDOFS =   186 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90798
+hp_strategy: error_est,rnorm =  1.54346e-05  3.77218e+00
+        NRDOFS =   190 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90785
+hp_strategy: error_est,rnorm =  1.34636e-05  3.77219e+00
+        NRDOFS =   194 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90774
+hp_strategy: error_est,rnorm =  1.17511e-05  3.77219e+00
+        NRDOFS =   198 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90764
+hp_strategy: error_est,rnorm =  1.02617e-05  3.77220e+00
+        NRDOFS =   201 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90760
+hp_strategy: error_est,rnorm =  9.31114e-06  3.77221e+00
+        NRDOFS =   205 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90752
+hp_strategy: error_est,rnorm =  8.13819e-06  3.77221e+00
+        NRDOFS =   209 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90745
+hp_strategy: error_est,rnorm =  7.11736e-06  3.77221e+00
+        NRDOFS =   213 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90739
+hp_strategy: error_est,rnorm =  6.22879e-06  3.77222e+00
+        NRDOFS =   217 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90733
+hp_strategy: error_est,rnorm =  5.45530e-06  3.77222e+00
+        NRDOFS =   221 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90729
+hp_strategy: error_est,rnorm =  4.78196e-06  3.77222e+00
+        NRDOFS =   225 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90725
+hp_strategy: error_est,rnorm =  4.19579e-06  3.77223e+00
+        NRDOFS =   229 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90721
+hp_strategy: error_est,rnorm =  3.68551e-06  3.77223e+00
+        NRDOFS =   233 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90718
+hp_strategy: error_est,rnorm =  3.24128e-06  3.77223e+00
+        NRDOFS =   237 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90716
+hp_strategy: error_est,rnorm =  2.85456e-06  3.77223e+00
+        NRDOFS =   241 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90713
+hp_strategy: error_est,rnorm =  2.51790e-06  3.77223e+00
+        NRDOFS =   245 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90711
+hp_strategy: error_est,rnorm =  2.22533e-06  3.77223e+00
+        NRDOFS =   249 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90710
+hp_strategy: error_est,rnorm =  1.97064e-06  3.77223e+00
+        NRDOFS =   253 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90708
+hp_strategy: error_est,rnorm =  1.74892e-06  3.77224e+00
+        NRDOFS =   257 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90707
+hp_strategy: error_est,rnorm =  1.55590e-06  3.77224e+00
+        NRDOFS =   261 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90706
+hp_strategy: error_est,rnorm =  1.38786e-06  3.77224e+00
+        NRDOFS =   265 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90705
+hp_strategy: error_est,rnorm =  1.24158e-06  3.77224e+00
+        NRDOFS =   271 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90703
+hp_strategy: error_est,rnorm =  1.04500e-06  3.77224e+00
+        NRDOFS =   275 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90702
+hp_strategy: error_est,rnorm =  9.34134e-07  3.77224e+00
+        NRDOFS =   280 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90701
+hp_strategy: error_est,rnorm =  8.09786e-07  3.77224e+00
+        NRDOFS =   285 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90701
+hp_strategy: error_est,rnorm =  7.03617e-07  3.77224e+00
+        NRDOFS =   289 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90700
+hp_strategy: error_est,rnorm =  6.30476e-07  3.77224e+00
+        NRDOFS =   294 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90699
+hp_strategy: error_est,rnorm =  5.48653e-07  3.77224e+00
+        NRDOFS =   299 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90699
+hp_strategy: error_est,rnorm =  4.77969e-07  3.77224e+00
+        NRDOFS =   304 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90698
+hp_strategy: error_est,rnorm =  4.16684e-07  3.77224e+00
+        NRDOFS =   309 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90698
+hp_strategy: error_est,rnorm =  3.63445e-07  3.77224e+00
+        NRDOFS =   314 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90698
+hp_strategy: error_est,rnorm =  3.17146e-07  3.77224e+00
+        NRDOFS =   319 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90697
+hp_strategy: error_est,rnorm =  2.76862e-07  3.77224e+00
+        NRDOFS =   324 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90697
+hp_strategy: error_est,rnorm =  2.41802e-07  3.77224e+00
+        NRDOFS =   329 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90697
+hp_strategy: error_est,rnorm =  2.11285e-07  3.77224e+00
+        NRDOFS =   334 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90696
+hp_strategy: error_est,rnorm =  1.84720e-07  3.77224e+00
+        NRDOFS =   339 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90696
+hp_strategy: error_est,rnorm =  1.61595e-07  3.77224e+00
+        NRDOFS =   344 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90696
+hp_strategy: error_est,rnorm =  1.41464e-07  3.77224e+00
+        NRDOFS =   349 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90696
+hp_strategy: error_est,rnorm =  1.23938e-07  3.77224e+00
+        NRDOFS =   354 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90696
+hp_strategy: error_est,rnorm =  1.08682e-07  3.77224e+00
+        NRDOFS =   359 EXACT RELATIVE ERROR IN PERCENT OF ENERGY NORM =   47.90696
+hp_strategy: error_est,rnorm =  9.5

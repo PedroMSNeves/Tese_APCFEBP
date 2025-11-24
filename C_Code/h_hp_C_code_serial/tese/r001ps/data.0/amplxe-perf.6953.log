@@ -1,0 +1,7 @@
+Using CPUID GenuineIntel-6-9E-A
+Control descriptor is not initialized
+Warning:
+FRONTEND_RETIRED.LATENCY_GE_4_PS event is not supported by the kernel.
+
+6954:perf-sync:ready:TSC=812828441279867
+failed to read counter FRONTEND_RETIRED.LATENCY_GE_4_PS

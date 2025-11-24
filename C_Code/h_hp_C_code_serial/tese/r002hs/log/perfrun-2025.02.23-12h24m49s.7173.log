@@ -1,0 +1,35 @@
+0 [4132853504] INFO perfrun.launcher <> - Launcher main begin
+3 [4132853504] INFO perfrun.launcher <> - MessageCatalogInit finished
+3 [4132853504] INFO perfrun.launcher <> - Launcher instance created
+3 [4132853504] INFO perfrun.launcher <> - argc = 6; cmdline = /opt/intel/oneapi/vtune/2025.0/bin32/amplxe-runss -dump-vdso -r /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r002hs --tmp-dir /tmp/amplxe-tmp-pedroneves 
+12 [4132853504] INFO perfrun.launcher <> - create msngr2::ICliToolContext
+12 [4132853504] INFO perfrun.launcher <> - create file finder object
+15 [4132236096] INFO perfrun.launcher <> - plugin [remoteplug] was disabled because it doesn't support the given collection type.
+15 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+15 [4132236096] INFO perfrun.vdso <> - dumping [vdso] pseudomodule
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132236096] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+16 [4132853504] INFO perfrun.launcher <> - Application exit code: 0
+16 [4132853504] INFO perfrun.launcher <> - Exit code: 0

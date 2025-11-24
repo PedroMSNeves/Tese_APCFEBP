@@ -1,0 +1,11 @@
+806 [140196098131712] INFO mrtehelpers.mrteenv <> - Product libs directory: /opt/intel/oneapi/vtune/2025.0/lib64
+806 [140196098131712] INFO mrtehelpers.mrteenv <> - File mask: amplxe_samplingmrte_clrprof*
+812 [140196098131712] INFO mrtehelpers.mrteenv <> - File name: libamplxe_samplingmrte_clrprof_1.0.so
+2040 [140195819140864] INFO mrtehelpers.attach <> - pid=7996
+2040 [140195819140864] INFO mrtehelpers.attach <> - baseName=samplingmrte
+2040 [140195819140864] INFO mrtehelpers.attach <> - dataDir=/home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs/data.0/
+2042 [140195819140864] ERROR mrtehelpers.attach <> - Failed to match pattern (\S+libjvm\.so), at file: vcs/mrtehelpers3/src/common/utils.cpp:1071
+2042 [140195819140864] ERROR mrtehelpers.attach <> - Not found libjvm, at file: vcs/mrtehelpers3/src/common/utils.cpp:1110
+2042 [140195819140864] ERROR mrtehelpers.attach <> - Java exe path is empty, at file: vcs/mrtehelpers3/src/common/utils.cpp:1481
+2053 [140195819140864] ERROR mrtehelpers.attach <> - Error accessing the socket, at file: vcs/mrtehelpers3/src/common/utils.cpp:1018
+2053 [140195819140864] ERROR mrtehelpers.attach <> - The specified process doesn't have diagnostics pipe, attach is impossible, at file: vcs/mrtehelpers3/src/attach/attach_mrte_profiler.cpp:117

@@ -1,0 +1,36 @@
+1 [139884963168576] INFO perfrun.launcher <> - Launcher main begin
+2 [139884963168576] INFO perfrun.launcher <> - MessageCatalogInit finished
+2 [139884963168576] INFO perfrun.launcher <> - Launcher instance created
+2 [139884963168576] INFO perfrun.launcher <> - argc = 6; cmdline = /opt/intel/oneapi/vtune/2025.0/bin64/amplxe-runss -dump-vdso -r /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs --tmp-dir /tmp/amplxe-tmp-pedroneves 
+42 [139884963168576] INFO perfrun.perfcollector <> - SEP tool path: /opt/intel/oneapi/vtune/2025.0/bin64/sep
+62 [139884963168576] INFO perfrun.launcher <> - create msngr2::ICliToolContext
+63 [139884963168576] INFO perfrun.launcher <> - create file finder object
+64 [139884953642752] INFO perfrun.launcher <> - plugin [remoteplug] was disabled because it doesn't support the given collection type.
+64 [139884953642752] INFO perfrun.launcher <> - plugin [system] was disabled because it doesn't support the given collection type.
+64 [139884953642752] INFO perfrun.vdso <> - dumping [vdso] pseudomodule
+65 [139884953642752] INFO perfrun.launcher <> - plugin [itt] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [ptracecollector] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [gpu] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [mrte] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [emon] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [cuscol] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [stdsrc] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [sep] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [vtsspp] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [perf] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [aoclprofile] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [tpss] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [media] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [parallelfs] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [power] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [ipmwatch] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [os_counters] was disabled because it doesn't support the given collection type.
+65 [139884953642752] INFO perfrun.launcher <> - plugin [l0_metrics] was disabled because it doesn't support the given collection type.
+65 [139884963168576] INFO perfrun.launcher <> - Application exit code: 0
+65 [139884963168576] INFO perfrun.launcher <> - Exit code: 0

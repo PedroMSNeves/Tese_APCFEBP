@@ -1,0 +1,518 @@
+1 [140196107657536] INFO perfrun.launcher <> - Launcher main begin
+2 [140196107657536] INFO perfrun.launcher <> - MessageCatalogInit finished
+2 [140196107657536] INFO perfrun.launcher <> - Launcher instance created
+2 [140196107657536] INFO perfrun.launcher <> - argc = 7; cmdline = /opt/intel/oneapi/vtune/2025.0/bin64/amplxe-runss --ui-output-format xml --ui-output-fd 14 --option-file /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs/config/runss.options 
+37 [140196107657536] INFO perfrun.perfcollector <> - SEP tool path: /opt/intel/oneapi/vtune/2025.0/bin64/sep
+58 [140196107657536] INFO perfrun.launcher <> - create msngr2::ICliToolContext
+59 [140196107657536] INFO perfrun.launcher <> - getProcessSetByName: found process, /proc/<pid>/stat = prog; pid = 7996
+63 [140196107657536] INFO perfrun.launcher <> - create file finder object
+63 [140196107657536] INFO perfrun.launcher <> - create a result directory: pattern = /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs pid = 7996
+65 [140196107657536] INFO perfrun.sdk <> - checked that the directory /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs is a local directory
+65 [140196107657536] INFO perfrun.sdk <> - the directory /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs is a local directory with FS type ID 61267
+65 [140196107657536] INFO perfrun.sdk <> - Check that directory /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs is accessible from the process #7996
+65 [140196107657536] INFO perfrun.sdk <> - Extracted UID=1000 EUID=1000 from 'Uid:	1000	1000	1000	1000'
+65 [140196107657536] INFO perfrun.sdk <> - Extracted UID=1000 EGID=1000 from 'Gid:	1000	1000	1000	1000'
+65 [140196107657536] INFO perfrun.sdk <> - Process #7996 is running under user UID=1000 GID=1000
+65 [140196107657536] INFO perfrun.sdk <> - Check that the directory /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs is accessible to the given user UID=1000 GID=1000
+66 [140196107657536] INFO perfrun.sdk <> - The directory is accessible.
+66 [140196107657536] INFO perfrun.sdk <> - UID=1000 has write permission to /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs
+67 [140196107657536] INFO perfrun.launcher <> - create data directory = /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs/data.0
+67 [140196107657536] INFO perfrun.launcher <> - Creating the master collection flag
+803 [140196107657536] INFO perfrun.launcher <> - Done creating the master collection flag
+805 [140196098131712] INFO perfrun.launcher <> - plugin [remoteplug] was disabled because it doesn't support the given collection type.
+805 [140196098131712] INFO perfrun.sdk <> - Allocating TMU :/home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs/data.0/systemcollector-8082-DESKTOP-JE12R7B.sc
+806 [140196098131712] INFO perfrun.system <> - Tpss based collection
+806 [140196098131712] INFO perfrun.launcher <> - plugin [ptracecollector] was disabled because it doesn't support the given collection type.
+806 [140196098131712] INFO perfrun.launcher <> - plugin [gpu] was disabled because it doesn't support the given collection type.
+806 [140196098131712] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+806 [140196098131712] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+806 [140196098131712] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+806 [140196098131712] INFO perfrun.mrte <> - system-wide mode is 0
+806 [140196098131712] INFO perfrun.mrte <> - Getting  mrte profiling environment ...
+817 [140196098131712] INFO perfrun.mrte <> - INTEL_MRTE_DATA_DIR=/home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs/data.0
+817 [140196098131712] INFO perfrun.mrte <> - INTEL_MRTE_HOST_NAME=DESKTOP-JE12R7B
+817 [140196098131712] INFO perfrun.mrte <> - JAVA_TOOL_OPTIONS=-agentlib:amplxe_samplingmrte_javaprof_1.0 -Dsun.boot.library.path=/opt/intel/oneapi/vtune/2025.0/lib32/runtime:/opt/intel/oneapi/vtune/2025.0/lib64/runtime
+817 [140196098131712] INFO perfrun.mrte <> - LD_LIBRARY_PATH=/opt/intel/oneapi/vtune/2025.0/lib32/runtime:/opt/intel/oneapi/vtune/2025.0/lib64/runtime:/opt/intel/oneapi/tbb/2021.13/env/../lib/intel64/gcc4.8:/opt/intel/oneapi/mpi/2021.13/opt/mpi/libfabric/lib:/opt/intel/oneapi/mpi/2021.13/lib:/opt/intel/oneapi/mkl/2024.2/lib:/opt/intel/oneapi/ippcp/2021.12/lib/:/opt/intel/oneapi/ipp/2021.12/lib:/opt/intel/oneapi/dpl/2022.6/lib:/opt/intel/oneapi/dnnl/2024.2/lib:/opt/intel/oneapi/debugger/2024.2/opt/debugger/lib:/opt/intel/oneapi/dal/2024.6/lib:/opt/intel/oneapi/compiler/2024.2/opt/compiler/lib:/opt/intel/oneapi/compiler/2024.2/lib:/opt/intel/oneapi/ccl/2021.13/lib/
+817 [140196098131712] INFO perfrun.mrte <> - CORECLR_ENABLE_PROFILING=1
+817 [140196098131712] INFO perfrun.mrte <> - CORECLR_PROFILER={AA5E4821-E3B1-479c-B7FF-5AD047D22CED}
+817 [140196098131712] INFO perfrun.mrte <> - CORECLR_PROFILER_PATH=/opt/intel/oneapi/vtune/2025.0/lib64/libamplxe_samplingmrte_clrprof_1.0.so
+817 [140196098131712] INFO perfrun.mrte <> - INTEL_MRTE_PROFILER_MODE=mixed
+817 [140196098131712] INFO perfrun.mrte <> - Data directory: /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs/data.0
+817 [140196098131712] INFO perfrun.mrte <> - Mrte plugin is initialized
+817 [140196098131712] INFO perfrun.launcher <> - plugin [emon] was disabled because it doesn't support the given collection type.
+817 [140196098131712] INFO perfrun.launcher <> - plugin [cuscol] was disabled because it doesn't support the given collection type.
+817 [140196098131712] INFO perfrun.launcher <> - plugin [stdsrc] was disabled because it doesn't support the given collection type.
+817 [140196098131712] INFO perfrun.launcher <> - plugin [sep] was disabled because it doesn't support the given collection type.
+817 [140196098131712] INFO perfrun.launcher <> - plugin [vtsspp] was disabled because it doesn't support the given collection type.
+817 [140196098131712] INFO perfrun.perfcollector <> - Platform type: 122
+817 [140196098131712] INFO perfrun.sdk <> - Reading value (2) from file: /proc/sys/kernel/perf_event_paranoid
+817 [140196098131712] INFO perfrun.perfcollector <> - checking access to: /opt/intel/oneapi/vtune/2025.0/bin64/amplxe-perf-priv
+817 [140196098131712] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/software
+817 [140196098131712] INFO perfrun.perfcollector <> - format: pmu format subdir doesn't exist
+817 [140196098131712] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: software
+817 [140196098131712] INFO perfrun.perfcollector <> - pmu added: software, idx: 0
+817 [140196098131712] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/uprobe
+818 [140196098131712] INFO perfrun.perfcollector <> - format: ref_ctr_offset: config:32-63, mask:32-63
+818 [140196098131712] INFO perfrun.perfcollector <> - format: retprobe: config:0, mask:0
+818 [140196098131712] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: uprobe
+818 [140196098131712] INFO perfrun.perfcollector <> - pmu caps: raw,format
+818 [140196098131712] INFO perfrun.perfcollector <> - pmu added: uprobe, idx: 0
+818 [140196098131712] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/cpu
+818 [140196098131712] INFO perfrun.perfcollector <> - format: event: config:0-7, mask:0-7
+818 [140196098131712] INFO perfrun.perfcollector <> - format: pc: config:19, mask:19
+818 [140196098131712] INFO perfrun.perfcollector <> - format: edge: config:18, mask:18
+818 [140196098131712] INFO perfrun.perfcollector <> - format: any: config:21, mask:21
+818 [140196098131712] INFO perfrun.perfcollector <> - format: offcore_rsp: config1:0-63, mask:0-63
+818 [140196098131712] INFO perfrun.perfcollector <> - format: ldlat: config1:0-15, mask:0-15
+818 [140196098131712] INFO perfrun.perfcollector <> - format: inv: config:23, mask:23
+818 [140196098131712] INFO perfrun.perfcollector <> - format: umask: config:8-15, mask:8-15
+818 [140196098131712] INFO perfrun.perfcollector <> - format: frontend: config1:0-23, mask:0-23
+818 [140196098131712] INFO perfrun.perfcollector <> - format: cmask: config:24-31, mask:24-31
+818 [140196098131712] INFO perfrun.perfcollector <> - hwInfo: PERF_CPU_PMU_DETAILS
+818 [140196098131712] INFO perfrun.perfcollector <> - pmu caps: raw,format,events,ldlat,frontend,offcore_rsp
+818 [140196098131712] INFO perfrun.perfcollector <> - pmu added: cpu, idx: 0
+818 [140196098131712] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/breakpoint
+818 [140196098131712] INFO perfrun.perfcollector <> - format: pmu format subdir doesn't exist
+818 [140196098131712] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: breakpoint
+818 [140196098131712] INFO perfrun.perfcollector <> - pmu added: breakpoint, idx: 0
+818 [140196098131712] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/tracepoint
+818 [140196098131712] INFO perfrun.perfcollector <> - format: pmu format subdir doesn't exist
+818 [140196098131712] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: tracepoint
+818 [140196098131712] INFO perfrun.perfcollector <> - pmu added: tracepoint, idx: 0
+818 [140196098131712] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/kprobe
+818 [140196098131712] INFO perfrun.perfcollector <> - format: retprobe: config:0, mask:0
+818 [140196098131712] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: kprobe
+818 [140196098131712] INFO perfrun.perfcollector <> - pmu caps: raw,format
+818 [140196098131712] INFO perfrun.perfcollector <> - pmu added: kprobe, idx: 0
+818 [140196098131712] INFO perfrun.perfcollector <> - dir found: /sys/bus/event_source/devices/msr
+818 [140196098131712] INFO perfrun.perfcollector <> - format: event: config:0-63, mask:0-63
+818 [140196098131712] INFO perfrun.perfcollector <> - hwInfo: not set, pmuFam: msr
+818 [140196098131712] INFO perfrun.perfcollector <> - pmu caps: raw,format,events
+818 [140196098131712] INFO perfrun.perfcollector <> - pmu added: msr, idx: 0
+818 [140196098131712] INFO perfrun.perfcollector <> - Perf tool path: /opt/intel/oneapi/vtune/2025.0/bin64/amplxe-perf
+818 [140196098131712] INFO perfrun.perfcollector <> - Data directory: /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs/data.0
+818 [140196098131712] INFO perfrun.perfcollector <> - Temp directory: /tmp/amplxe-tmp-pedroneves
+818 [140196098131712] INFO perfrun.perfcollector <> - Perf sync path: /opt/intel/oneapi/vtune/2025.0/bin64/amplxe-perf-sync
+818 [140196098131712] INFO perfrun.perfcollector <> - Hypervisor = Microsoft Hv
+818 [140196098131712] INFO perfrun.perfcollector <> - Counting mode is requested
+818 [140196098131712] WARN perfrun.launcher <> - Messenger::say: Only user space will be profiled due to credentials lack. Consider changing /proc/sys/kernel/perf_event_paranoid file for enabling kernel space profiling.
+818 [140196098131712] INFO perfrun.perfcollector <> - Sample after multiplier: 1
+818 [140196098131712] INFO perfrun.sdk <> - runCmd: /opt/intel/oneapi/vtune/2025.0/bin64/sep -dry-run -sam 1 -ec CPU_CLK_UNHALTED.THREAD,CPU_CLK_UNHALTED.REF_TSC:sample:sa=2200000,INST_RETIRED.ANY:sample:sa=2200000,CPU_CLK_UNHALTED.REF_XCLK,CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE,FP_ARITH_INST_RETIRED.SCALAR_SINGLE,FP_ARITH_INST_RETIRED.128B_PACKED_SINGLE,FP_ARITH_INST_RETIRED.256B_PACKED_SINGLE,FP_ARITH_INST_RETIRED.SCALAR_DOUBLE,FP_ARITH_INST_RETIRED.128B_PACKED_DOUBLE,FP_ARITH_INST_RETIRED.256B_PACKED_DOUBLE,UOPS_EXECUTED.X87,UOPS_RETIRED.RETIRE_SLOTS:sample:sa=2000003,UOPS_EXECUTED.THREAD -experimental
+819 [140196098131712] INFO perfrun.sdk <> - runCmd started PID 8088
+830 [140196098131712] INFO perfrun.perfcollector <> - SepDryRun RC = true
+830 [140196098131712] INFO perfrun.perfcollector <> - Loading SEP event configuration
+830 [140196098131712] INFO perfrun.perfcollector <> - pmu: cpu
+830 [140196098131712] INFO perfrun.perfcollector <> - group_id: 0
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 3: CPU_CLK_UNHALTED.REF_XCLK
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 4: CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 5: FP_ARITH_INST_RETIRED.SCALAR_SINGLE
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 6: FP_ARITH_INST_RETIRED.128B_PACKED_SINGLE
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 3: cccr: addr: 186, value: 53013c
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 4: cccr: addr: 187, value: 53023c
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 5: cccr: addr: 188, value: 5302c7
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 6: cccr: addr: 189, value: 5308c7
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffde6e40
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffe17b7d
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffde6e40
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 3: data: addr: c1, value: ffffffffffff9e55
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 4: data: addr: c2, value: ffffffffffff9e55
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 5: data: addr: c3, value: ffffffffffe17b7d
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 6: data: addr: c4, value: ffffffffffe17b7d
+830 [140196098131712] INFO perfrun.perfcollector <> - group_id: 1
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 7: FP_ARITH_INST_RETIRED.256B_PACKED_SINGLE
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 8: FP_ARITH_INST_RETIRED.SCALAR_DOUBLE
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 9: FP_ARITH_INST_RETIRED.128B_PACKED_DOUBLE
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 10: FP_ARITH_INST_RETIRED.256B_PACKED_DOUBLE
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 7: cccr: addr: 186, value: 5320c7
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 8: cccr: addr: 187, value: 5301c7
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 9: cccr: addr: 188, value: 5304c7
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 10: cccr: addr: 189, value: 5310c7
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffde6e40
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffe17b7d
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffde6e40
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 7: data: addr: c1, value: ffffffffffe17b7d
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 8: data: addr: c2, value: ffffffffffe17b7d
+830 [140196098131712] INFO perfrun.perfcollector <> - event_id: 9: data: addr: c3, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 10: data: addr: c4, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - group_id: 2
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 2: INST_RETIRED.ANY
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 0: CPU_CLK_UNHALTED.THREAD
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 1: CPU_CLK_UNHALTED.REF_TSC
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 11: UOPS_EXECUTED.X87
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 12: UOPS_RETIRED.RETIRE_SLOTS
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 13: UOPS_EXECUTED.THREAD
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 11: cccr: addr: 186, value: 5310b1
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 12: cccr: addr: 187, value: 5302c2
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 13: cccr: addr: 188, value: 5301b1
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 2: data: addr: 309, value: ffffffffffde6e40
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 0: data: addr: 30a, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 1: data: addr: 30b, value: ffffffffffde6e40
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 11: data: addr: c1, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 12: data: addr: c2, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - event_id: 13: data: addr: c3, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - Converting events to Perf format
+831 [140196098131712] INFO perfrun.perfcollector <> - event: 0: CPU_CLK_UNHALTED.THREAD
+831 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: ffffffff, value: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - data: addr: 30a, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+831 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: event: 3c
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD'/D
+831 [140196098131712] INFO perfrun.perfcollector <> - event: 1: CPU_CLK_UNHALTED.REF_TSC
+831 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: ffffffff, value: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - data: addr: 30b, value: ffffffffffde6e40
+831 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+831 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: event: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 3
+831 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/umask=0x3,name='CPU_CLK_UNHALTED.REF_TSC'/D
+831 [140196098131712] INFO perfrun.perfcollector <> - event: 2: INST_RETIRED.ANY
+831 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: ffffffff, value: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - data: addr: 309, value: ffffffffffde6e40
+831 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+831 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: event: c0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0xc0,name='INST_RETIRED.ANY'/D
+831 [140196098131712] INFO perfrun.perfcollector <> - event: 3: CPU_CLK_UNHALTED.REF_XCLK
+831 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 53013c
+831 [140196098131712] INFO perfrun.perfcollector <> - data: addr: c1, value: ffffffffffff9e55
+831 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+831 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: event: 3c
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 1
+831 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0x3c,umask=0x1,name='CPU_CLK_UNHALTED.REF_XCLK'/
+831 [140196098131712] INFO perfrun.perfcollector <> - event: 4: CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE
+831 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 53023c
+831 [140196098131712] INFO perfrun.perfcollector <> - data: addr: c2, value: ffffffffffff9e55
+831 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+831 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: event: 3c
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 2
+831 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0x3c,umask=0x2,name='CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE'/
+831 [140196098131712] INFO perfrun.perfcollector <> - event: 5: FP_ARITH_INST_RETIRED.SCALAR_SINGLE
+831 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 5302c7
+831 [140196098131712] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+831 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: event: c7
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 2
+831 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0xc7,umask=0x2,name='FP_ARITH_INST_RETIRED.SCALAR_SINGLE'/
+831 [140196098131712] INFO perfrun.perfcollector <> - event: 6: FP_ARITH_INST_RETIRED.128B_PACKED_SINGLE
+831 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 5308c7
+831 [140196098131712] INFO perfrun.perfcollector <> - data: addr: c4, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+831 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: event: c7
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 8
+831 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0xc7,umask=0x8,name='FP_ARITH_INST_RETIRED.128B_PACKED_SINGLE'/
+831 [140196098131712] INFO perfrun.perfcollector <> - event: 7: FP_ARITH_INST_RETIRED.256B_PACKED_SINGLE
+831 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 5320c7
+831 [140196098131712] INFO perfrun.perfcollector <> - data: addr: c1, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+831 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: event: c7
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 20
+831 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0xc7,umask=0x20,name='FP_ARITH_INST_RETIRED.256B_PACKED_SINGLE'/
+831 [140196098131712] INFO perfrun.perfcollector <> - event: 8: FP_ARITH_INST_RETIRED.SCALAR_DOUBLE
+831 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 5301c7
+831 [140196098131712] INFO perfrun.perfcollector <> - data: addr: c2, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+831 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: event: c7
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 1
+831 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0xc7,umask=0x1,name='FP_ARITH_INST_RETIRED.SCALAR_DOUBLE'/
+831 [140196098131712] INFO perfrun.perfcollector <> - event: 9: FP_ARITH_INST_RETIRED.128B_PACKED_DOUBLE
+831 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 5304c7
+831 [140196098131712] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+831 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+831 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: event: c7
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+831 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 4
+831 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0xc7,umask=0x4,name='FP_ARITH_INST_RETIRED.128B_PACKED_DOUBLE'/
+831 [140196098131712] INFO perfrun.perfcollector <> - event: 10: FP_ARITH_INST_RETIRED.256B_PACKED_DOUBLE
+832 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: 189, value: 5310c7
+832 [140196098131712] INFO perfrun.perfcollector <> - data: addr: c4, value: ffffffffffe17b7d
+832 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+832 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: event: c7
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 10
+832 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0xc7,umask=0x10,name='FP_ARITH_INST_RETIRED.256B_PACKED_DOUBLE'/
+832 [140196098131712] INFO perfrun.perfcollector <> - event: 11: UOPS_EXECUTED.X87
+832 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: 186, value: 5310b1
+832 [140196098131712] INFO perfrun.perfcollector <> - data: addr: c1, value: ffffffffffe17b7d
+832 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+832 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: event: b1
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 10
+832 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0xb1,umask=0x10,name='UOPS_EXECUTED.X87'/
+832 [140196098131712] INFO perfrun.perfcollector <> - event: 12: UOPS_RETIRED.RETIRE_SLOTS
+832 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: 187, value: 5302c2
+832 [140196098131712] INFO perfrun.perfcollector <> - data: addr: c2, value: ffffffffffe17b7d
+832 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+832 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: event: c2
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 2
+832 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0xc2,umask=0x2,name='UOPS_RETIRED.RETIRE_SLOTS'/
+832 [140196098131712] INFO perfrun.perfcollector <> - event: 13: UOPS_EXECUTED.THREAD
+832 [140196098131712] INFO perfrun.perfcollector <> - cccr: addr: 188, value: 5301b1
+832 [140196098131712] INFO perfrun.perfcollector <> - data: addr: c3, value: ffffffffffe17b7d
+832 [140196098131712] INFO perfrun.perfcollector <> - pmu config: cpu
+832 [140196098131712] INFO perfrun.perfcollector <> - config: any: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: cmask: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: edge: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: event: b1
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: frontend: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: inv: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: ldlat: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config1: offcore_rsp: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: pc: 0
+832 [140196098131712] INFO perfrun.perfcollector <> - config: umask: 1
+832 [140196098131712] INFO perfrun.perfcollector <> - format: cpu/event=0xb1,umask=0x1,name='UOPS_EXECUTED.THREAD'/
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD'/Du, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/umask=0x3,name='CPU_CLK_UNHALTED.REF_TSC'/Du, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0xc0,name='INST_RETIRED.ANY'/Du, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0x3c,umask=0x1,name='CPU_CLK_UNHALTED.REF_XCLK'/u, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0x3c,umask=0x2,name='CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE'/u, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0xc7,umask=0x2,name='FP_ARITH_INST_RETIRED.SCALAR_SINGLE'/u, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0xc7,umask=0x8,name='FP_ARITH_INST_RETIRED.128B_PACKED_SINGLE'/u, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0xc7,umask=0x20,name='FP_ARITH_INST_RETIRED.256B_PACKED_SINGLE'/u, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0xc7,umask=0x1,name='FP_ARITH_INST_RETIRED.SCALAR_DOUBLE'/u, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0xc7,umask=0x4,name='FP_ARITH_INST_RETIRED.128B_PACKED_DOUBLE'/u, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0xc7,umask=0x10,name='FP_ARITH_INST_RETIRED.256B_PACKED_DOUBLE'/u, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0xb1,umask=0x10,name='UOPS_EXECUTED.X87'/u, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0xc2,umask=0x2,name='UOPS_RETIRED.RETIRE_SLOTS'/u, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - event: cpu/event=0xb1,umask=0x1,name='UOPS_EXECUTED.THREAD'/u, added for counting
+832 [140196098131712] INFO perfrun.perfcollector <> - attaching to pid: 4294967295, m_mode: 10, mode: 3
+832 [140196073350912] INFO perfrun.perfcollector <> - Perf stat trace pipe capacity: read = 1048576, write = 1048576
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu0/topology/core_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-1) from file: /sys/devices/system/cpu/cpu0/topology/thread_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu1/topology/core_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-1) from file: /sys/devices/system/cpu/cpu1/topology/thread_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu2/topology/core_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (2-3) from file: /sys/devices/system/cpu/cpu2/topology/thread_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu3/topology/core_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (2-3) from file: /sys/devices/system/cpu/cpu3/topology/thread_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu4/topology/core_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (4-5) from file: /sys/devices/system/cpu/cpu4/topology/thread_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu5/topology/core_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (4-5) from file: /sys/devices/system/cpu/cpu5/topology/thread_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu6/topology/core_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (6-7) from file: /sys/devices/system/cpu/cpu6/topology/thread_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu7/topology/core_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (6-7) from file: /sys/devices/system/cpu/cpu7/topology/thread_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu8/topology/core_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (8-9) from file: /sys/devices/system/cpu/cpu8/topology/thread_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu9/topology/core_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (8-9) from file: /sys/devices/system/cpu/cpu9/topology/thread_siblings_list
+833 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu10/topology/core_siblings_list
+834 [140196064958208] INFO perfrun.sdk <> - Reading value (10-11) from file: /sys/devices/system/cpu/cpu10/topology/thread_siblings_list
+834 [140196064958208] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu11/topology/core_siblings_list
+834 [140196064958208] INFO perfrun.sdk <> - Reading value (10-11) from file: /sys/devices/system/cpu/cpu11/topology/thread_siblings_list
+834 [140196064958208] ERROR perfrun.sdk <> - boost::filesystem::exists(filename) 'gh2::error::IsNot.Valid.File(filename):/sys/bus/event_source/devices/cpu_core/cpus'
+_sdks/release_posix-x86_64_icx_2023.0.0_gnutools_9.2_binutils_2.28/perfrun_1.33.15/include/perfrun1/sdk/utils.hpp(767): gh2::error_code_t runtool::sdk::loadFileValue(RetType &, const cpil2::uchar_t *) [RetType = std::basic_string<char>]
+, at file: _sdks/release_posix-x86_64_icx_2023.0.0_gnutools_9.2_binutils_2.28/perfrun_1.33.15/include/perfrun1/sdk/utils.hpp:767
+834 [140196064958208] ERROR perfrun.sdk <> - boost::filesystem::exists(filename) 'gh2::error::IsNot.Valid.File(filename):/sys/bus/event_source/devices/cpu_atom/cpus'
+_sdks/release_posix-x86_64_icx_2023.0.0_gnutools_9.2_binutils_2.28/perfrun_1.33.15/include/perfrun1/sdk/utils.hpp(767): gh2::error_code_t runtool::sdk::loadFileValue(RetType &, const cpil2::uchar_t *) [RetType = std::basic_string<char>]
+, at file: _sdks/release_posix-x86_64_icx_2023.0.0_gnutools_9.2_binutils_2.28/perfrun_1.33.15/include/perfrun1/sdk/utils.hpp:767
+834 [140196073350912] INFO perfrun.sdk <> - runCmd: /opt/intel/oneapi/vtune/2025.0/bin64/amplxe-perf stat -v --log-fd 9 --scale -x ; -e cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD'/Du,cpu/umask=0x3,name='CPU_CLK_UNHALTED.REF_TSC'/Du,cpu/event=0xc0,name='INST_RETIRED.ANY'/Du,cpu/event=0x3c,umask=0x1,name='CPU_CLK_UNHALTED.REF_XCLK'/u,cpu/event=0x3c,umask=0x2,name='CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE'/u,cpu/event=0xc7,umask=0x2,name='FP_ARITH_INST_RETIRED.SCALAR_SINGLE'/u,cpu/event=0xc7,umask=0x8,name='FP_ARITH_INST_RETIRED.128B_PACKED_SINGLE'/u,cpu/event=0xc7,umask=0x20,name='FP_ARITH_INST_RETIRED.256B_PACKED_SINGLE'/u,cpu/event=0xc7,umask=0x1,name='FP_ARITH_INST_RETIRED.SCALAR_DOUBLE'/u,cpu/event=0xc7,umask=0x4,name='FP_ARITH_INST_RETIRED.128B_PACKED_DOUBLE'/u,cpu/event=0xc7,umask=0x10,name='FP_ARITH_INST_RETIRED.256B_PACKED_DOUBLE'/u,cpu/event=0xb1,umask=0x10,name='UOPS_EXECUTED.X87'/u,cpu/event=0xc2,umask=0x2,name='UOPS_RETIRED.RETIRE_SLOTS'/u,cpu/event=0xb1,umask=0x1,name='UOPS_EXECUTED.THREAD'/u /opt/intel/oneapi/vtune/2025.0/bin64/amplxe-perf-sync dryrun tsc
+834 [140196073350912] INFO perfrun.sdk <> - runCmd started PID 8091
+897 [140196073350912] INFO perfrun.perfcollector <> - Monitor: runCmd RC = true
+897 [140196098131712] INFO perfrun.launcher <> - plugin [aoclprofile] was disabled because it doesn't support the given collection type.
+898 [140196098131712] INFO perfrun.tpss <> - initialize tpss controller
+898 [140196098131712] INFO perfrun.tpss <> - configure collection mode: value = cpu:counters:nostack
+898 [140196098131712] INFO perfrun.tpss <> - configure collection mode: value = cpu:stack
+898 [140196098131712] INFO perfrun.tpss <> - default obj-size-min=1024
+898 [140196098131712] INFO perfrun.tpss <> - default hash-table-size=0
+898 [140196098131712] INFO perfrun.launcher <> - plugin [media] was disabled because it doesn't support the given collection type.
+898 [140196098131712] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+898 [140196098131712] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+898 [140196098131712] INFO perfrun.launcher <> - plugin [parallelfs] was disabled because it doesn't support the given collection type.
+898 [140196098131712] INFO perfrun.launcher <> - plugin [power] was disabled because it doesn't support the given collection type.
+898 [140196098131712] INFO perfrun.launcher <> - plugin [] was disabled because it doesn't support the given collection type.
+898 [140196098131712] INFO perfrun.launcher <> - plugin [ipmwatch] was disabled because it doesn't support the given collection type.
+898 [140196098131712] INFO perfrun.launcher <> - plugin [os_counters] was disabled because it doesn't support the given collection type.
+898 [140196098131712] INFO perfrun.launcher <> - plugin [l0_metrics] was disabled because it doesn't support the given collection type.
+898 [140196107657536] INFO perfrun.launcher <> - set environment variable: LD_LIBRARY_PATH = /opt/intel/oneapi/vtune/2025.0/lib32/runtime:/opt/intel/oneapi/vtune/2025.0/lib64/runtime:/opt/intel/oneapi/tbb/2021.13/env/../lib/intel64/gcc4.8:/opt/intel/oneapi/mpi/2021.13/opt/mpi/libfabric/lib:/opt/intel/oneapi/mpi/2021.13/lib:/opt/intel/oneapi/mkl/2024.2/lib:/opt/intel/oneapi/ippcp/2021.12/lib/:/opt/intel/oneapi/ipp/2021.12/lib:/opt/intel/oneapi/dpl/2022.6/lib:/opt/intel/oneapi/dnnl/2024.2/lib:/opt/intel/oneapi/debugger/2024.2/opt/debugger/lib:/opt/intel/oneapi/dal/2024.6/lib:/opt/intel/oneapi/compiler/2024.2/opt/compiler/lib:/opt/intel/oneapi/compiler/2024.2/lib:/opt/intel/oneapi/ccl/2021.13/lib/
+898 [140196107657536] INFO perfrun.launcher <> - set environment variable: INTEL_LIBITTNOTIFY32 = /opt/intel/oneapi/vtune/2025.0/lib32/runtime/libittnotify_collector.so
+898 [140196107657536] INFO perfrun.launcher <> - set environment variable: INTEL_LIBITTNOTIFY64 = /opt/intel/oneapi/vtune/2025.0/lib64/runtime/libittnotify_collector.so
+899 [140196107657536] INFO perfrun.launcher <> - set environment variable: INTEL_ITTNOTIFY_GROUPS = 
+899 [140196107657536] INFO perfrun.launcher <> - set environment variable: INTEL_JIT_PROFILER32 = /opt/intel/oneapi/vtune/2025.0/lib32/runtime/libittnotify_collector.so
+899 [140196107657536] INFO perfrun.launcher <> - set environment variable: INTEL_JIT_PROFILER64 = /opt/intel/oneapi/vtune/2025.0/lib64/runtime/libittnotify_collector.so
+899 [140196107657536] INFO perfrun.launcher <> - set environment variable: CCL_ITT_LEVEL = 1
+900 [140196107657536] INFO perfrun.launcher <> - set environment variable: ENABLE_JITPROFILING = 1
+900 [140196107657536] INFO perfrun.launcher <> - set environment variable: CL_CONFIG_USE_VTUNE = True
+900 [140196107657536] INFO perfrun.launcher <> - set environment variable: KMP_FORKJOIN_FRAMES = 0
+900 [140196107657536] INFO perfrun.launcher <> - set environment variable: KMP_FORKJOIN_FRAMES_MODE = 0
+901 [140196107657536] INFO perfrun.launcher <> - set environment variable: INTEL_MRTE_DATA_DIR = /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs/data.0
+901 [140196107657536] INFO perfrun.launcher <> - set environment variable: INTEL_MRTE_HOST_NAME = DESKTOP-JE12R7B
+901 [140196107657536] INFO perfrun.launcher <> - set environment variable: JAVA_TOOL_OPTIONS = -agentlib:amplxe_samplingmrte_javaprof_1.0 -Dsun.boot.library.path=/opt/intel/oneapi/vtune/2025.0/lib32/runtime:/opt/intel/oneapi/vtune/2025.0/lib64/runtime
+901 [140196107657536] INFO perfrun.launcher <> - set environment variable: LD_LIBRARY_PATH = /opt/intel/oneapi/vtune/2025.0/lib32/runtime:/opt/intel/oneapi/vtune/2025.0/lib64/runtime:/opt/intel/oneapi/tbb/2021.13/env/../lib/intel64/gcc4.8:/opt/intel/oneapi/mpi/2021.13/opt/mpi/libfabric/lib:/opt/intel/oneapi/mpi/2021.13/lib:/opt/intel/oneapi/mkl/2024.2/lib:/opt/intel/oneapi/ippcp/2021.12/lib/:/opt/intel/oneapi/ipp/2021.12/lib:/opt/intel/oneapi/dpl/2022.6/lib:/opt/intel/oneapi/dnnl/2024.2/lib:/opt/intel/oneapi/debugger/2024.2/opt/debugger/lib:/opt/intel/oneapi/dal/2024.6/lib:/opt/intel/oneapi/compiler/2024.2/opt/compiler/lib:/opt/intel/oneapi/compiler/2024.2/lib:/opt/intel/oneapi/ccl/2021.13/lib/
+902 [140196107657536] INFO perfrun.launcher <> - set environment variable: CORECLR_ENABLE_PROFILING = 1
+902 [140196107657536] INFO perfrun.launcher <> - set environment variable: CORECLR_PROFILER = {AA5E4821-E3B1-479c-B7FF-5AD047D22CED}
+902 [140196107657536] INFO perfrun.launcher <> - set environment variable: CORECLR_PROFILER_PATH = /opt/intel/oneapi/vtune/2025.0/lib64/libamplxe_samplingmrte_clrprof_1.0.so
+902 [140196107657536] INFO perfrun.launcher <> - set environment variable: INTEL_MRTE_PROFILER_MODE = mixed
+902 [140196107657536] INFO perfrun.launcher <> - RpcServer: run RPC server to handle requests
+903 [140196107657536] INFO perfrun.launcher <> - ProcessSticker object was created for process with pid = 7996
+903 [140196107657536] INFO perfrun.launcher <> - Launcher was attached to PID = 7996
+904 [140196098131712] WARN perfrun.system <> - Folder "/sys/kernel/debug/kvm"doesn't exist, at file: vcs/perfrun1/plugins/system/src/trace_writer.cpp:720
+904 [140196098131712] WARN perfrun.system <> - Folder "/var/run/libvirt/qemu/"doesn't exist, at file: vcs/perfrun1/plugins/system/src/trace_writer.cpp:800
+905 [140196098131712] WARN perfrun.sdk <> - Failed to find xl binary on any of the system paths: /bin, /sbin, /usr/bin, /usr/sbin., at file: vcs/perfrun1/sdk/src/utils.cpp:205
+905 [140196098131712] WARN perfrun.system <> - Could not start ContainerMapping collector, at file: vcs/perfrun1/plugins/system/src/controller.cpp:450
+943 [140196098131712] INFO perfrun.vdso <> - Helper runtool '/opt/intel/oneapi/vtune/2025.0/bin32/amplxe-runss -dump-vdso -r /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs --tmp-dir /tmp/amplxe-tmp-pedroneves' returned 0
+1032 [140196098131712] INFO perfrun.vdso <> - Helper runtool '/opt/intel/oneapi/vtune/2025.0/bin64/amplxe-runss -dump-vdso -r /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs --tmp-dir /tmp/amplxe-tmp-pedroneves' returned 0
+1032 [140196098131712] INFO perfrun.itt <> - attach itt controller to pid #7996
+1033 [140196098131712] WARN perfrun.itt <> - attach itt controller to pid #7996failed, probably not configured, at file: vcs/perfrun1/plugins/itt/src/controller.cpp:258
+1033 [140196098131712] INFO perfrun.mrte <> - Attach to pid #7996
+1033 [140196098131712] INFO perfrun.perfcollector <> - attaching to pid: 7996, m_mode: 10, mode: 11
+1033 [140195835926272] INFO perfrun.perfcollector <> - Perf stat trace pipe capacity: read = 1048576, write = 1048576
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu0/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-1) from file: /sys/devices/system/cpu/cpu0/topology/thread_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu1/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-1) from file: /sys/devices/system/cpu/cpu1/topology/thread_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu2/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (2-3) from file: /sys/devices/system/cpu/cpu2/topology/thread_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu3/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (2-3) from file: /sys/devices/system/cpu/cpu3/topology/thread_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu4/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (4-5) from file: /sys/devices/system/cpu/cpu4/topology/thread_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu5/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (4-5) from file: /sys/devices/system/cpu/cpu5/topology/thread_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu6/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (6-7) from file: /sys/devices/system/cpu/cpu6/topology/thread_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu7/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (6-7) from file: /sys/devices/system/cpu/cpu7/topology/thread_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu8/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (8-9) from file: /sys/devices/system/cpu/cpu8/topology/thread_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu9/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (8-9) from file: /sys/devices/system/cpu/cpu9/topology/thread_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu10/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (10-11) from file: /sys/devices/system/cpu/cpu10/topology/thread_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (0-11) from file: /sys/devices/system/cpu/cpu11/topology/core_siblings_list
+1034 [140196073350912] INFO perfrun.sdk <> - Reading value (10-11) from file: /sys/devices/system/cpu/cpu11/topology/thread_siblings_list
+1034 [140196073350912] ERROR perfrun.sdk <> - boost::filesystem::exists(filename) 'gh2::error::IsNot.Valid.File(filename):/sys/bus/event_source/devices/cpu_core/cpus'
+_sdks/release_posix-x86_64_icx_2023.0.0_gnutools_9.2_binutils_2.28/perfrun_1.33.15/include/perfrun1/sdk/utils.hpp(767): gh2::error_code_t runtool::sdk::loadFileValue(RetType &, const cpil2::uchar_t *) [RetType = std::basic_string<char>]
+, at file: _sdks/release_posix-x86_64_icx_2023.0.0_gnutools_9.2_binutils_2.28/perfrun_1.33.15/include/perfrun1/sdk/utils.hpp:767
+1034 [140196073350912] ERROR perfrun.sdk <> - boost::filesystem::exists(filename) 'gh2::error::IsNot.Valid.File(filename):/sys/bus/event_source/devices/cpu_atom/cpus'
+_sdks/release_posix-x86_64_icx_2023.0.0_gnutools_9.2_binutils_2.28/perfrun_1.33.15/include/perfrun1/sdk/utils.hpp(767): gh2::error_code_t runtool::sdk::loadFileValue(RetType &, const cpil2::uchar_t *) [RetType = std::basic_string<char>]
+, at file: _sdks/release_posix-x86_64_icx_2023.0.0_gnutools_9.2_binutils_2.28/perfrun_1.33.15/include/perfrun1/sdk/utils.hpp:767
+1035 [140195835926272] INFO perfrun.sdk <> - runCmd: /opt/intel/oneapi/vtune/2025.0/bin64/amplxe-perf stat -v --log-fd 25 --control=fd:26,29 --scale -x ; -p 7996 -e cpu/event=0x3c,name='CPU_CLK_UNHALTED.THREAD'/Du,cpu/umask=0x3,name='CPU_CLK_UNHALTED.REF_TSC'/Du,cpu/event=0xc0,name='INST_RETIRED.ANY'/Du,cpu/event=0x3c,umask=0x1,name='CPU_CLK_UNHALTED.REF_XCLK'/u,cpu/event=0x3c,umask=0x2,name='CPU_CLK_UNHALTED.ONE_THREAD_ACTIVE'/u,cpu/event=0xc7,umask=0x2,name='FP_ARITH_INST_RETIRED.SCALAR_SINGLE'/u,cpu/event=0xc7,umask=0x8,name='FP_ARITH_INST_RETIRED.128B_PACKED_SINGLE'/u,cpu/event=0xc7,umask=0x20,name='FP_ARITH_INST_RETIRED.256B_PACKED_SINGLE'/u,cpu/event=0xc7,umask=0x1,name='FP_ARITH_INST_RETIRED.SCALAR_DOUBLE'/u,cpu/event=0xc7,umask=0x4,name='FP_ARITH_INST_RETIRED.128B_PACKED_DOUBLE'/u,cpu/event=0xc7,umask=0x10,name='FP_ARITH_INST_RETIRED.256B_PACKED_DOUBLE'/u,cpu/event=0xb1,umask=0x10,name='UOPS_EXECUTED.X87'/u,cpu/event=0xc2,umask=0x2,name='UOPS_RETIRED.RETIRE_SLOTS'/u,cpu/event=0xb1,umask=0x1,name='UOPS_EXECUTED.THREAD'/u /opt/intel/oneapi/vtune/2025.0/bin64/amplxe-perf-sync sync tsc
+1035 [140195835926272] INFO perfrun.sdk <> - runCmd started PID 8103
+1058 [140196098131712] INFO perfrun.tpss <> - attach tpss controller to pid #7996
+2065 [140196107657536] INFO perfrun.launcher <> - Launcher: all plugins were attached to PID = 7996
+2065 [140196107657536] INFO perfrun.launcher <> - DirectoryMonitor object was created
+2065 [140196107657536] INFO perfrun.launcher <> - DirectoryMonitor: a callback was added
+2065 [140196107657536] INFO perfrun.launcher <> - DirectoryMonitor was started with pingTime = 1000
+2065 [140196107657536] INFO perfrun.launcher <> - DeadlineTimer is going to be constructed
+2065 [140196107657536] INFO perfrun.launcher <> - DeadlineTimer: a callback was added
+6067 [140196107657536] INFO perfrun.launcher <> - Launcher: detach command was received or the profiled  application was terminated
+6074 [140196098131712] INFO perfrun.itt <> - detach itt controller
+6075 [140196098131712] INFO perfrun.itt <> - detach itt controller done
+6076 [140195835926272] INFO perfrun.perfcollector <> - Monitor: runCmd RC = true
+6076 [140196098131712] INFO perfrun.perfcollector <> - Monitor: state = 3, error = 1
+6076 [140196098131712] INFO perfrun.tpss <> - stop tpss controller
+6076 [140196098131712] INFO perfrun.sdk <> - De-allocating TMU: /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs/data.0/systemcollector-8082-DESKTOP-JE12R7B.sc
+6076 [140196098131712] INFO perfrun.system <> - closed the system trace file: /home/pedroneves/Tese/Tese_Code/Tese_CPAPOE/C_Code/h_hp_C_code_upgrade_MUMPS/tese/r003hs/data.0/systemcollector-8082-DESKTOP-JE12R7B.sc
+6077 [140196107657536] INFO perfrun.launcher <> - DeadlineTimer is going to be destroyed
+6077 [140196107657536] INFO perfrun.launcher <> - DeadlineTimer was destroyed
+6077 [140196107657536] INFO perfrun.launcher <> - DirectoryMonitor object was destroyed
+6077 [140196107657536] INFO perfrun.launcher <> - Application exit code: 0
+6077 [140196107657536] INFO perfrun.launcher <> - Exit code: 0

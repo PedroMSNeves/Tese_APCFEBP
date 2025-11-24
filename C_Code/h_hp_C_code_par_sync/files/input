@@ -1,0 +1,13 @@
+7000001,8000000 MAXVERS,MAXNODS - max nr of vertex and middle nodes
+2           NRELIS - number of elements in the initial mesh
+2           norder - uniform order of approximation for the initial mesh
+1.d0        XL - length of the interval in which the BVP is set
+1  3        BC's flags
+1           NREQNS - number of equations
+
+
+
+
+
+
+
